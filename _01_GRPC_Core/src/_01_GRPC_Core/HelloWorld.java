@@ -1,0 +1,11 @@
+package _01_GRPC_Core;
+
+public class HelloWorld {
+
+	public static void main(String[] args) {
+		System.out.println("hello");
+		// TODO Auto-generated method stub
+
+	}
+
+}
